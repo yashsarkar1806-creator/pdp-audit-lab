@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDP Audit Lab: product page conversion audit for DTC marketers</title>
+<meta name="description" content="Paste a product page's HTML and get a weighted 26-check conversion audit, category scores, ranked fixes and an illustrative upside estimate. Runs fully in your browser.">
+<link rel="stylesheet" href="style.css"></head>
+<body><header><h1>PDP Audit Lab</h1><p>Paste product-page HTML. Get a weighted conversion audit and a ranked fix list. Runs entirely in your browser; nothing is uploaded.</p></header>
+<main>
+<section class="card"><h2>1. Page HTML</h2>
+<div class="row"><button data-s="weak">Load weak sample</button><button data-s="medium">Load medium sample</button><button data-s="strong">Load strong sample</button><span class="muted">Samples are synthetic pages for a fictional brand, Chaiwala Co.</span></div>
+<label for="html">Paste page source (View Source, copy all)</label><textarea id="html" rows="9" spellcheck="false" placeholder="<html>...</html>"></textarea>
+<div class="row"><button id="run" class="primary">Run audit</button><button id="base">Save as baseline</button><button id="md">Download Markdown</button><button id="csv">Download CSV</button></div></section>
+<section class="card" id="out" hidden aria-live="polite"><h2>2. Result</h2><div id="score" class="score"></div><div id="delta" class="muted"></div><h3>Category scores</h3><div id="cats"></div><h3>Ranked fixes</h3><ol id="fixes"></ol><h3>All checks</h3><table id="tbl"><thead><tr><th>Check</th><th>Category</th><th>Status</th><th>Detail</th></tr></thead><tbody></tbody></table></section>
+<section class="card" id="upcard" hidden><h2>3. Illustrative upside</h2><p class="muted">Edit the assumptions. This is a planning aid, not a forecast: each audit point is assumed to be worth a fixed relative conversion lift, capped.</p>
+<div class="grid"><label>Monthly visits<input id="visits" type="number" value="20000" min="0"></label><label>Conversion rate %<input id="cr" type="number" value="1.8" step="0.1" min="0"></label><label>AOV (₹ or A$)<input id="aov" type="number" value="1499" min="0"></label><label>Lift per point %<input id="lpp" type="number" value="0.6" step="0.1" min="0"></label><label>Cap %<input id="cap" type="number" value="35" min="0"></label></div><div id="up"></div></section>
+</main><footer>MIT licence. Synthetic sample data. Heuristic checks, not a substitute for A/B testing. <a href="https://github.com/yashsarkar1806-creator/pdp-audit-lab">Source</a></footer>
+<script src="core.js"></script><script src="samples.js"></script><script src="app.js"></script></body></html>
